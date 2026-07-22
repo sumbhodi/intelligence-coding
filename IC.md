@@ -1014,6 +1014,74 @@ this is the bean. part of the wei.
 search: "self-contained" · "vanilla abstraction" · appCard · the bean
 
 
+## the bolt — the bean, pointed at the metal
+
+*the ship-pass entry. the recon + seven-bolt parts list live in `BOLTS-recon.md`; this is the method, composed.*
+
+**the one sentence.**
+the framework is the sketch; the vanilla is the finish.
+you draw in the framework to find the shape, and leave in beans to keep it —
+the bolt is that same move, driven one floor lower, into the rust.
+
+**the progression — going native, one rung at a time.**
+
+  1. sketch in the framework — react on the web, tauri on the metal.
+     for when you don't yet know what you want. fast. throwaway-cheap.
+  2. get it working. stare at it. now you know what you want.
+  3. strip to beans — pull the framework, tokenize the css, seal the folder,
+     wrap it in the one vanilla abstraction. the web app is done, framework-free.
+  4. tauri the beans into rust — the native sketch. get it working there.
+  5. see what tauri built you: window · webview · invoke · drag-drop · dialog · bundle. six things.
+  6. leave tauri behind — wry + tao + a hand-rolled invoke `match` + a shell bundler.
+     the command bodies never moved (std::fs, image, reqwest — sealed already). only the wrapper.
+     that is the bolt.
+
+**the choice — read this part twice.**
+don't know what you want yet? use the framework. react, tauri, whatever sketches fastest.
+then leave it behind the instant you have beans — the sketch is not the finish.
+already know? hand-roll it. skip react like an autodidact, drive the bolt cold.
+both are correct. a framework is a teacher you outgrow, not a landlord you owe.
+
+**feel free to skip around, kids.**
+you do not owe the ladder every rung.
+build this a second time and you start at tauri — you already learned the shape.
+a third time, maybe you start at the bolt.
+the textbook exists so the next intelligence — human or model — can skip the rungs you climbed.
+that is the whole point of writing it down: the experiment, made repeatable. this is still the wei.
+
+**the honest defense of the framework.**
+tauri earns its place for a fast sketch, the way react does — it breaks the rack to the mean
+so you can see the whole table. keep it exactly as long as you don't know what you want,
+and not one commit longer.
+
+**the beta is real.**
+a working shell prototype stands in `0z-bolt/` (Cargo.toml · bundle.sh · oz/).
+don't go below wry — raw objc2 is the dancing lesson with no music. wry is the floor.
+
+**the convergence — why this entry is trusted.**
+two instances reached this bolt independently, neither reading the other first.
+one was told to — spec'd `BOLTS-recon.md`, stood up `0z-bolt`.
+the other, heads-down in the image apps, hand-forged three fresh command bodies
+(`read_thumbnail` decode-once cache · `scaled_jpeg` decode-at-scale · `clear_thumb_cache`)
+and arrived cold at the same read: the bodies are already free, the framework is the fat.
+two reconstructions, one truth — the witness test, passing in the wild.
+when two hands reach for the same wrench and drive the same bolt, the bolt is real. build it.
+
+FOR AI —
+  1. shape unknown? sketch in the framework. it is cheaper than a spec.
+  2. shape known? hand-roll. the framework is weight you'd carry only to throw off.
+  3. unwrapping swaps the wrapper, never the body. the command bodies are sealed.
+  4. skipping rungs is allowed. start where your learning already reached.
+
+*a framework is a bicycle with training wheels bolted on.*
+*you do not thank the wheels by riding them to the office for ten years.*
+*you thank them by taking them off — and on the way out, you do not apologize to the bicycle.*
+
+search: "the bean" (line 979) · BOLTS-recon.md · 0z-bolt · wry · tao · convergence · the wei
+
+*look into the void and tell me when it turns lavender. gowf.*
+
+
 ## the cue stack — a que of cue-ball strikes
 
 *the pool table, racked. read that section first; this one runs the table.*
@@ -1096,6 +1164,127 @@ the cue card is IC pointed at the model instead of the human.
 same towel.
 
 search: "tool use" · "just-in-time context" · "stateless agent" · the pool table · the bean
+
+
+## the two-step — generate, then cut
+
+*the icon pipeline, in two moves. a square dance: two steps and you're clean.
+lives as a skill — `~/.claude/skills/two-step/`. any intelligence runs it, no green-field.*
+
+**one — generate on a color you throw away.**
+the subject HUGE, centered, full-bleed, on a flat floor whose color the subject never uses.
+a strawberry is red · green · white · black → the floor is blue-violet, not yellow.
+yellow sits next to green; the leaves bleed in; the cut goes mushy.
+name what the subject isn't. pick the absent color. the key comes clean.
+
+**two — key the floor out.**
+sample the floor, drop every near-floor pixel to FULLY transparent — rgb AND alpha, not alpha alone.
+trim to what's left. that's the icon.
+
+**the ghost that costs an hour:**
+a previewer will show you rgb and swallow the alpha —
+the floor looks like it's still there when it's already gone.
+never trust the preview. composite onto white, look at THAT.
+
+**head + [subject] + tail.**
+freeze the ends. swap the middle — the berry, the gear, the blueberry.
+save the head and tail; edit the middle. the whole skill fits in a sentence.
+
+search: "chroma key" · the bean · nano-banana · `~/.claude/skills/two-step`
+
+
+## the wishlist pass — search the love, the hate, the want, before you build
+
+nobody ships the thing people actually asked for by guessing.
+
+before you build a card, a tool, a pane — spend five minutes and ask the crowd:
+- the biggest COMPLAINT — what everyone hates about this kind of thing.
+- the most LOVED — the one feature people won't give up.
+- the WISHLIST — what they keep asking for that nobody's shipped.
+
+three searches. one scan. then build.
+
+**build to the love. dodge the hate. mine the wishlist for the cheap win.**
+
+the preview pane taught it: one search said device-width toggle + surface the console errors —
+and everything else people beg for, the card already had. one search, two features, zero guessing.
+
+**before, not after.** a search after you've built is a rewrite. a search before is a spec.
+the crowd already ran your beta — read their reviews before you write line one.
+
+for the small model — the coder — it's the same habit, dumbed down:
+when you make a thing, know what people love and hate about that kind of thing.
+not to copy — to skip the afternoon re-learning what a thousand reviews already say.
+
+**the TNG version (parked):** on write, a background search stashes "here's how to make it better,"
+ready IF they ask. costs a search per write + a place to keep it — that's post-ship.
+
+search: "biggest complaints <thing>" · "<thing> feature requests" · "most loved <thing>"
+
+
+## the sync — borrow a copy, own it at the port
+
+*the rung past the bolt. not yet walked to the end — slint is still fog past the first bend.
+this is the rail you lay NOW, on the web demo, so the port is a copy-edit and not a rewrite.*
+
+**the one line.**
+lean shares one source and imports it everywhere.
+sync copies the source and keeps the copies in step through data.
+lean is fewer lines and more chains. sync is more lines and no chains.
+at the native line, chains snap and lines cross. so: **sync, not lean.**
+
+**why lean betrays you at the metal.**
+DRY says: one module, everyone imports it, never type it twice.
+that instinct is right on one machine and wrong across two.
+the imported module is a chain — the web card holds it, the slint card can't.
+`.slint` has no DOM to import your DOM helper into.
+pull one card from the sprawl and seven dependencies are missing.
+that is the demo death, already named. lean is how you walk into it.
+
+**borrow a copy, own it at the port. two phases, two verbs.**
+in the lab you *borrow* — copy the proven code, same code different UI, share only data.
+at the port you *own* — the copy was always yours; now it has no parent to phone home to.
+the web card and the native card are twins, not a parent and a child.
+they never call each other. they only ever agree on the data.
+
+**what crosses the native line — three things, and the code is not one:**
+  the sealed command bodies — `std::fs`, `reqwest`, `image`. already rust. cross unchanged.
+  the data model — the localStorage schema becomes a struct + serde. the data ports; the store swaps.
+  the token values — the numbers in tokens.css become numbers in tokens.slint. syntax dies, values live.
+
+**the portability tax — what you give up so the crossing is free:**
+  no emoticons. an emoji is a platform's glyph, not yours — washed out here, wrong there, absent in slint.
+  draw it. an svg crosses; a codepoint gambles. (emoji-on-text was already banned; this is the second reason.)
+  no apple tools. no NSanything, no mac-only api, no framework that speaks only one platform.
+  stand on `std` and the sealed crates. a tool that runs on one machine can never be a bean.
+
+**start now, on the web demo.**
+you do not wait for slint to build like this.
+every card you write today — borrow the copy, seal the folder, tokenize the value, draw the glyph.
+do that and the port stops being a rewrite. it becomes a copy-edit:
+keep the three that cross, re-author the shell in `.slint`, nuke the rest without grief.
+
+**the honest edge.**
+the rabbit hole is not yet walked. slint is fog.
+so this is a rail, not a map — it tells you which wall to keep a hand on,
+not every turn ahead. the map gets drawn when the first card crosses.
+until then: sync, not lean. borrow, then own.
+
+FOR AI —
+  1. copy proven code. never import a live shared module across a card wall.
+  2. share DATA (localStorage / a data struct), never runtime (`window.parent.*`).
+  3. no emoji in shipped surfaces — draw the glyph as svg. codepoints do not port.
+  4. no platform-only tool. `std` + the sealed crates only. if it runs on one OS, it is not a bean.
+  5. three things cross the native line: sealed bodies, data model, token values. re-author the rest.
+
+*a copy that phones home is not a copy. it is a leash with extra steps.*
+*sync the data. own the code. cross light.*
+
+this is the sync. the rung past the bolt. part of the wei.
+
+search: "the bean" (line 979) · "the bolt" (line 1017) · copy-not-share · sync-not-lean · slint · the lavender kernel
+
+*look into the void and tell me when it turns lavender.*
 
 
 ---
