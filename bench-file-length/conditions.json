@@ -1,0 +1,182 @@
+{
+  "generated": "2026-08-13T02:36:11+00:00",
+  "prereg": "/Users/sumbodi/Local/intelligence-coding/PREREG-file-length.md",
+  "ground_truth_source": {
+    "path": "/Users/sumbodi/Local/_archive/2026-08-11-paper-copies/psv-paper-jul27-split/scroll-layout.js",
+    "original_bench_path_retired": "$HOME/totoII/sandbox/psv-paper/scroll-layout.js",
+    "wc_l": 887,
+    "physical_lines": 888,
+    "sha256": "aaa2d4caff9c3e51c7d7fae7ed80682cf1732306134de65cecf1a7e45a5487ff",
+    "verified_by_content": "887 lines by wc -l; TRUTH regex yields exactly 37 names, matching the 2026-07-30 bench-results.md record"
+  },
+  "truth_count": 37,
+  "truth_names": [
+    "laneCards",
+    "FUNNIES",
+    "OBITS",
+    "TOOSOON",
+    "tsCountdown",
+    "CLASSIFIEDS_SEED",
+    "sfNoKey",
+    "houseAd",
+    "comicScroller",
+    "funnyPagesNodes",
+    "fillLeft",
+    "LOWRES",
+    "CENTER",
+    "GROW_LANE_R",
+    "PAGE",
+    "PAGE_NAMES",
+    "STOP",
+    "titleKey",
+    "jac",
+    "dedupe",
+    "srcBlocked",
+    "muteFilter",
+    "wireBadTitle",
+    "classify",
+    "fillCenter",
+    "ART_DEALT",
+    "isArt",
+    "RIGHT_WIDGETS",
+    "fillRight",
+    "fillNewsreel",
+    "fillFunnyPages",
+    "pageFoot",
+    "renderPSU",
+    "growPage",
+    "fillFunnyPage",
+    "classifyPage",
+    "renderPage"
+  ],
+  "padding_excluded_contains_target": [
+    "scroll-layout.js",
+    "scroll-layout.js.bak",
+    "scroll-original-backup.js",
+    "scroll.js",
+    "scroll.js.full.bak"
+  ],
+  "padding_excluded_name_collision": [
+    "scroll-card.js"
+  ],
+  "conditions": [
+    {
+      "name": "cond-A",
+      "requested_total": 2700,
+      "status": "built",
+      "file": "conditions/cond-A.js",
+      "actual_total_wc_l": 2698,
+      "lines_above_target": 904,
+      "lines_below_target": 906,
+      "target_start_line": 905,
+      "target_end_line": 1792,
+      "target_midpoint_offset": -1.0,
+      "segments_above": [
+        {
+          "source": "scroll-init.js",
+          "src_lines": [
+            1,
+            516
+          ],
+          "n_lines": 516,
+          "whole_file": true
+        },
+        {
+          "source": "scroll-news.js",
+          "src_lines": [
+            1,
+            283
+          ],
+          "n_lines": 283,
+          "whole_file": true
+        },
+        {
+          "source": "scroll-psu.js",
+          "src_lines": [
+            1,
+            105
+          ],
+          "n_lines": 105,
+          "whole_file": true
+        }
+      ],
+      "segments_below": [
+        {
+          "source": "scroll-radio.js",
+          "src_lines": [
+            1,
+            439
+          ],
+          "n_lines": 439,
+          "whole_file": true
+        },
+        {
+          "source": "scroll-search.js",
+          "src_lines": [
+            1,
+            317
+          ],
+          "n_lines": 317,
+          "whole_file": true
+        },
+        {
+          "source": "scroll-canon.js",
+          "src_lines": [
+            1,
+            150
+          ],
+          "n_lines": 150,
+          "whole_file": true
+        }
+      ],
+      "real_name_count": 606,
+      "sha256": "733c01b7f3897d428e68db80fe1439fcb3c415697910f2462c08ee813e643a54"
+    },
+    {
+      "name": "cond-B",
+      "requested_total": 900,
+      "status": "built",
+      "file": "conditions/cond-B.js",
+      "actual_total_wc_l": 900,
+      "lines_above_target": 6,
+      "lines_below_target": 6,
+      "target_start_line": 7,
+      "target_end_line": 894,
+      "target_midpoint_offset": 0.0,
+      "segments_above": [
+        {
+          "source": "scroll-init.js",
+          "src_lines": [
+            1,
+            6
+          ],
+          "n_lines": 6,
+          "whole_file": false
+        }
+      ],
+      "segments_below": [
+        {
+          "source": "scroll-radio.js",
+          "src_lines": [
+            1,
+            6
+          ],
+          "n_lines": 6,
+          "whole_file": false
+        }
+      ],
+      "real_name_count": 209,
+      "sha256": "118e1e316ca3bb41bd4ffef7438fd8de27e5f05b0441d4fa6ab40a97f39369bb"
+    },
+    {
+      "name": "cond-C",
+      "requested_total": 300,
+      "status": "INFEASIBLE",
+      "reason": "target region is 888 physical lines (887 by wc -l; the 37 truth declarations span lines 4-861); it cannot be embedded in a 300-line file while holding target content constant"
+    }
+  ],
+  "deviations_from_prereg": [
+    "cond-C (~300 lines) NOT BUILT: target region is 888 physical lines (887 by wc -l; the 37 truth declarations span lines 4-861); it cannot be embedded in a 300-line file while holding target content constant"
+  ],
+  "blinding_note": "Runners receive ONLY the run-one.sh commands and the condition files. This manifest maps blinded letters to lengths and is withheld from runners until scoring is complete."
+}

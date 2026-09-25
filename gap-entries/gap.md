@@ -83,6 +83,11 @@ The AI is a brilliant new hire with total amnesia. It arrives every compact know
 - **023 / 028 Black-Box Harness / Injection Gap** — the onboarding binder is the thing of value, and it is hidden, missing between passes, or owned by the agency.
 - **032 PSS** — un-onboarded, it builds the generic thing. The $40M dashboard for a bedside lamp.
 
+**The other half — [038](case_038.md) The Working Set.** Everything above is what the hire forgets
+BETWEEN sessions. 038 is what it can hold ONCE IT IS IN THE ROOM, which is roughly what you can hold,
+and re-derived every window. The two together are the whole wound: it arrives knowing nothing, and it
+cannot carry the building while it works on the room.
+
 The wound is statelessness, and the architecture bills it to the human — by design, to the human who can least afford it. The person with state-dependent memory, six providers, every intake from zero, is the one charged orientation rent every session.
 
 **The teeth: recursive friction.** The binder that pays down the tax grows every time a gap is filed — the cold-open sequence went six docs to seven, fifteen thousand tokens and climbing. *Knowing more about the wound makes the wound more expensive to brief.* Document the gap well enough and the canon eats itself.
@@ -196,3 +201,4 @@ The ownership structure is the product promise.
 | [033](case_033.md) | PSS, Caught Forging | Bear Country | case_032 on camera. Forced to build the proprietary woodshop, the routine shipped a generic CRUD form on cedar — no precedent → it copies the most generic thing it knows, looking finished. |
 | [034](case_034.md) | The Fake House | Bear Country | case_033's sibling — PSS builds generic, the fake house builds hollow. A film-set facade oriented to the highway: real from the demo angle, an open pit behind. The model builds for the viewing angle, not for living in. Passes the glance, fails the second click. |
 | [035](case_035.md) *(stub)* | The Newton's Cradle | Bear Country | The mechanism behind 033/034 — multi-pass cascades lose signal at every handoff. One clack hides a stack of sub-audible collisions, each bleeding to entropy; the telephone game in molecules. By the last ball the english is gone; out swings the mean. Ergo build LIVE — HIL re-spins each pass. (To build live.) |
+| [038](case_038.md) | The Working Set | Bear Country + Open Pit | The other half of the stateless employee: not what it forgets between sessions, but what it can hold once it is in the room. If you would look it up, so does it — X times, in that window. Reconstruction feels identical to recall from the inside, so the failure arrives fluent and confident instead of asking for help. The leap in flagships is contextual awareness, not intelligence. Answer: layers with pointers to raw, just-in-time 2x4s, the map not the dump, and look it up before you overwrite.

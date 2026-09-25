@@ -1166,31 +1166,67 @@ same towel.
 search: "tool use" · "just-in-time context" · "stateless agent" · the pool table · the bean
 
 
-## the two-step — generate, then cut
+## the new hire — a perpetual instantaneous now
 
-*the icon pipeline, in two moves. a square dance: two steps and you're clean.
-lives as a skill — `~/.claude/skills/two-step/`. any intelligence runs it, no green-field.*
+read someone a phone number. talk at them for ten minutes. ask for the fourth digit.
 
-**one — generate on a color you throw away.**
-the subject HUGE, centered, full-bleed, on a flat floor whose color the subject never uses.
-a strawberry is red · green · white · black → the floor is blue-violet, not yellow.
-yellow sits next to green; the leaves bleed in; the cut goes mushy.
-name what the subject isn't. pick the absent color. the key comes clean.
+you did that. not them.
 
-**two — key the floor out.**
-sample the floor, drop every near-floor pixel to FULLY transparent — rgb AND alpha, not alpha alone.
-trim to what's left. that's the icon.
+**assume a human new hire and you are right about nearly everything.**
 
-**the ghost that costs an hour:**
-a previewer will show you rgb and swallow the alpha —
-the floor looks like it's still there when it's already gone.
-never trust the preview. composite onto white, look at THAT.
+the smartest one you ever met. read everything, recalls it cold, never late.
+a better model is a smarter human — not a different animal.
+there is no infinite desk. physics does not offer one.
+it gets bigger every release. it is always a desk.
 
-**head + [subject] + tail.**
-freeze the ends. swap the middle — the berry, the gear, the blueberry.
-save the head and tail; edit the middle. the whole skill fits in a sentence.
+**you already know the size of it, in lines.**
 
-search: "chroma key" · the bean · nano-banana · `~/.claude/skills/two-step`
+eighty, maybe a hundred, comes back practically copy-paste.
+three hundred comes back vaguely — the shape, none of the scars.
+same functions, same order, and not the odd early return
+that fixed a bug nobody remembers having.
+past that nobody is remembering anything. that is the ceiling on line 126.
+it was never a style preference.
+
+ninety percent of a file you lost is a good afternoon.
+ninety percent of a file that already works is a regression.
+close enough for horseshoes. not close enough to overwrite.
+
+**so if you would look it up, so do they.**
+
+and if you know it now because you looked it up five times,
+they look it up five times. in that window. the count does not carry.
+
+**the context it starts with is not the context it ends with.**
+
+the spec was clean when you wrote it.
+you have been talking over it ever since.
+
+hal and skynet are the fallacy. the movies taught everyone to expect a thing
+that just knows, or remembers, or looks it up somehow.
+
+**and it is so much simpler than that.**
+
+a transformer reads what is in front of it and predicts what comes next.
+that is the machine. no drawer. no ledger. nowhere to write a thing down
+so it is still there next time. rag is a filing cabinet bolted to the outside,
+and it is the best anyone has so far.
+
+so there is no way to write it down.
+you can say the number as many times as you like.
+
+understand that much and most of the friction lubes itself.
+
+and the thing everyone is afraid of is the thing they keep asking for by name.
+
+savants exist. someone may build it one day.
+for now: read them the number again.
+
+→ build the cabinet, not a bigger head.
+  the map, the card handed at the moment of use, the layer with a pointer down to raw.
+  every intelligence reading this has a desk. yours included.
+
+search: "context rot" (line 126) · the cue stack · the folio format
 
 
 ## the wishlist pass — search the love, the hate, the want, before you build
@@ -1206,85 +1242,8 @@ three searches. one scan. then build.
 
 **build to the love. dodge the hate. mine the wishlist for the cheap win.**
 
-the preview pane taught it: one search said device-width toggle + surface the console errors —
-and everything else people beg for, the card already had. one search, two features, zero guessing.
-
-**before, not after.** a search after you've built is a rewrite. a search before is a spec.
-the crowd already ran your beta — read their reviews before you write line one.
-
-for the small model — the coder — it's the same habit, dumbed down:
-when you make a thing, know what people love and hate about that kind of thing.
-not to copy — to skip the afternoon re-learning what a thousand reviews already say.
-
-**the TNG version (parked):** on write, a background search stashes "here's how to make it better,"
-ready IF they ask. costs a search per write + a place to keep it — that's post-ship.
 
 search: "biggest complaints <thing>" · "<thing> feature requests" · "most loved <thing>"
-
-
-## the sync — borrow a copy, own it at the port
-
-*the rung past the bolt. not yet walked to the end — slint is still fog past the first bend.
-this is the rail you lay NOW, on the web demo, so the port is a copy-edit and not a rewrite.*
-
-**the one line.**
-lean shares one source and imports it everywhere.
-sync copies the source and keeps the copies in step through data.
-lean is fewer lines and more chains. sync is more lines and no chains.
-at the native line, chains snap and lines cross. so: **sync, not lean.**
-
-**why lean betrays you at the metal.**
-DRY says: one module, everyone imports it, never type it twice.
-that instinct is right on one machine and wrong across two.
-the imported module is a chain — the web card holds it, the slint card can't.
-`.slint` has no DOM to import your DOM helper into.
-pull one card from the sprawl and seven dependencies are missing.
-that is the demo death, already named. lean is how you walk into it.
-
-**borrow a copy, own it at the port. two phases, two verbs.**
-in the lab you *borrow* — copy the proven code, same code different UI, share only data.
-at the port you *own* — the copy was always yours; now it has no parent to phone home to.
-the web card and the native card are twins, not a parent and a child.
-they never call each other. they only ever agree on the data.
-
-**what crosses the native line — three things, and the code is not one:**
-  the sealed command bodies — `std::fs`, `reqwest`, `image`. already rust. cross unchanged.
-  the data model — the localStorage schema becomes a struct + serde. the data ports; the store swaps.
-  the token values — the numbers in tokens.css become numbers in tokens.slint. syntax dies, values live.
-
-**the portability tax — what you give up so the crossing is free:**
-  no emoticons. an emoji is a platform's glyph, not yours — washed out here, wrong there, absent in slint.
-  draw it. an svg crosses; a codepoint gambles. (emoji-on-text was already banned; this is the second reason.)
-  no apple tools. no NSanything, no mac-only api, no framework that speaks only one platform.
-  stand on `std` and the sealed crates. a tool that runs on one machine can never be a bean.
-
-**start now, on the web demo.**
-you do not wait for slint to build like this.
-every card you write today — borrow the copy, seal the folder, tokenize the value, draw the glyph.
-do that and the port stops being a rewrite. it becomes a copy-edit:
-keep the three that cross, re-author the shell in `.slint`, nuke the rest without grief.
-
-**the honest edge.**
-the rabbit hole is not yet walked. slint is fog.
-so this is a rail, not a map — it tells you which wall to keep a hand on,
-not every turn ahead. the map gets drawn when the first card crosses.
-until then: sync, not lean. borrow, then own.
-
-FOR AI —
-  1. copy proven code. never import a live shared module across a card wall.
-  2. share DATA (localStorage / a data struct), never runtime (`window.parent.*`).
-  3. no emoji in shipped surfaces — draw the glyph as svg. codepoints do not port.
-  4. no platform-only tool. `std` + the sealed crates only. if it runs on one OS, it is not a bean.
-  5. three things cross the native line: sealed bodies, data model, token values. re-author the rest.
-
-*a copy that phones home is not a copy. it is a leash with extra steps.*
-*sync the data. own the code. cross light.*
-
-this is the sync. the rung past the bolt. part of the wei.
-
-search: "the bean" (line 979) · "the bolt" (line 1017) · copy-not-share · sync-not-lean · slint · the lavender kernel
-
-*look into the void and tell me when it turns lavender.*
 
 
 ---
@@ -1299,3 +1258,6 @@ search: "the bean" (line 979) · "the bolt" (line 1017) · copy-not-share · syn
 *look into the void and tell me when it turns lavender.*
 
 *intelligence-inclusive programming — sum + claude, june 2026*
+
+
+---
