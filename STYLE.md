@@ -295,6 +295,12 @@ UI / TIPS     40 chars target. 50 absolute max.
 > ⚠ **Not changed yet, his call:** 0z Monaco enforces the old number in its rule table
 > (`0zweb/oz/cards/monaco/parts/24-ic-rules.js` #21, `test: l => l.length > 100`), and `IC-FOR-SQUIGGY.md` is
 > generated from that table. At 60, Squiggy would flag most existing lines.
+>
+> ✅ **CORRECTION, same night:** his *"drop squiggy to 60 as well, can it be a fuzzy rule to allow for indents and stylistic
+> choices?"* #21 is 60 now, fuzzy three ways: indent free, twelve of grace (a line flags past 72), and comment lines, urls
+> and one long string exempt. Measured on conductor.js, it flags 514 lines where the old 100 rule flagged 989, because the
+> old one flagged every long comment in the house. `IC-FOR-SQUIGGY.md` is regenerated, not hand-edited: its generator was
+> lost with 0z-desk, so `ic-for-squiggy.js` was rebuilt here and proven against the old doc first.
 
 **template literals break to new lines. always.**
 HTML doesn't care about whitespace between flex children.
