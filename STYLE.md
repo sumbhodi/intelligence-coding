@@ -277,6 +277,25 @@ UI / TIPS     40 chars target. 50 absolute max.
               lines that don't wrap.
 ```
 
+> ⭐ **CORRECTION 28 Sep 2026: 60 ACROSS, 60 DOWN.** Jaims: *"I think we made up page width and heights … my
+> teacher uses 60 x 60 … I was just guessing, making it up, she has decades of experience. I tried it, I like it too."*
+> His CS-1410 teacher keeps 60 characters across and 60 lines on screen, and her lecture videos are cut to it. The
+> 80/100 above was our guess and is kept because it was the rule until tonight. The reason under it still holds:
+> past the line, restructure the nesting instead of wrapping. Only the number moved.
+>
+> ```
+> CODE          60 across, indent included. past 60: break the line, or
+>               the nesting wants restructuring.
+>               60 down: one piece of code fits one screen.
+> UI / TIPS     unchanged: 40 target, 50 max.
+> ```
+>
+> It showed up first in the bear, which was drawing a trailing `// comment` past both numbers at half a screen:
+> notes go outside the code now, and the code box holds about 60 characters across (0zdeck/make-html.py, piecesHtml).
+> ⚠ **Not changed yet, his call:** 0z Monaco enforces the old number in its rule table
+> (`0zweb/oz/cards/monaco/parts/24-ic-rules.js` #21, `test: l => l.length > 100`), and `IC-FOR-SQUIGGY.md` is
+> generated from that table. At 60, Squiggy would flag most existing lines.
+
 **template literals break to new lines. always.**
 HTML doesn't care about whitespace between flex children.
 the newline costs nothing. the readability pays back immediately.

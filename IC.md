@@ -49,6 +49,10 @@
 #   Code: 80 content + indent, hard cap 100. No phone excuses.
 #   UI/tips: 40 target, 50 max. Everything on screen → phone rule.
 #   Indent is free. Total is not. Past 100: restructure the nesting.
+#   ⭐ CORRECTION 28 Sep 2026: 60 across, 60 down, his teacher's page ("she has
+#   decades of experience. I tried it, I like it too"). 80/100 was our guess.
+#   Code: 60 across, indent included; 60 lines to a screen. UI/tips unchanged.
+#   The rule and its reason: STYLE.md, "page width". Squiggy's table: not yet.
 #
 #   THE FOLIO FORMAT (line 72)
 #   1080 lines. ~40KB. Pages of 100 lines. TOC at page 0.
