@@ -1609,6 +1609,16 @@ nothing of hers is copied here, no text and no code; the shape is what we learne
 student take the test cold. a teacher who structures a lesson that cleanly has written instructions an intelligence can follow,
 whichever kind of intelligence is reading.
 
+> **his correction, the same night — it was her ASSIGNMENTS, not her lessons.** *"the assignments in canvas are hers and that is what
+> inspired the ic note … I couldn't find the lesson, it was just instructions on building the file she wanted to see, that worked how she
+> wanted it to work. there were like 3-4 things, out of 17 step process, 15 minutes out of hours, with actual java knowledge, but her do
+> this, do this, make it pass this test, make it give this output, was like brilliant for AI."*
+>
+> so the credit is narrower, and sharper. her lab instructions are an **acceptance spec**: do this, then this; it must pass this test; it
+> must print this output. that is the **for-the-AI** half of a guide, nearly whole: a bot can follow it and check itself against it. what
+> it leaves out is the **for-the-human** half, the lesson: of seventeen steps, three or four carried actual java. the guide shape above is
+> her spec with the lesson put back: the steps and the tests as she wrote them for the machine, the why written down for the person.
+
 **one guide, three readers.** every guide we make now is one source with three parts, so nothing is written twice:
 
 - **for the human:** what it is · the stack, every language its own row (which part, which language, where it runs, what wraps it) ·
