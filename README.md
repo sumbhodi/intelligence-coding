@@ -16,6 +16,7 @@ yes. on purpose. the ick is, deliberately, crap.
 *the front door, in root. filename → one line. jump or leave.*
 
 ```
+TIMELINE.md ....................... the road — the journey in order, a living doc, no number
 building-with-ai.md ............... the method — why your horse has to duck
 IC.md ............................. the rules — global, any language, any intelligence
 STYLE.md .......................... the practice — tip icons, three themes, PSS antipatterns
