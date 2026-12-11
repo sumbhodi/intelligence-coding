@@ -383,3 +383,25 @@ nice picture nobody opens. **Every clickable thing in art announces itself, thre
 
 **And count it.** "2 of 5 found" turns looking into playing, and the count says there is more. Phones have no hover: tags always on.
 **Why:** discovery is the reward, but only if you know there is something to discover. Gamify everything; never hide the game.
+
+### The why, and the exit — the Klein bottle of attention (10 Dec 2026, his, same night)
+
+*"Personalized onboarding, avatars, PBL, high score leaderboards, badges. Dopamine, extrinsic reward, operant conditioning. This is all
+public knowledge: how social media became addicting. So we make it fun, we make it like a video game. We use the technology marketing and
+PR have used for decades, to make people better at math, more informed, self-aware, empowered, an internal locus of control. This is
+basically my 'can we make it like a Klein bottle': use the tools to show you the exit, with the tools to live a fully fulfilled life."*
+
+**The kit, named plainly**, because it is public and the people who sell attention already use all of it:
+
+- **Personalized onboarding** — the first minute is about *you*: your name, your class, your goal.
+- **Avatars** — a self to play as (the cast, the bots, the player picker in the Trivia Game).
+- **PBL: points, badges, leaderboards** — and **high scores**, kept in the visitor's own browser unless they choose otherwise.
+- **The loop under them** — dopamine on a schedule, extrinsic reward, operant conditioning: do the thing, get the light, do it again.
+
+**Pointed the other way.** The same loop that sells you a feed teaches fractions, reads the news with you, and hands the controls back.
+The target is not time-on-site; it is **math done, a thing understood, a skill owned, an internal locus of control.**
+
+**The exit is built in — that is the Klein bottle.** A funnel that pours back into itself: the game carries you in, and every reward
+points at the door, the real skill, the offline life, the thing you can now do without the game. Known hazard, also public knowledge: the
+**overjustification effect** (an outside reward can crowd out the inside one). So the extrinsic layer is scaffolding: loud at the start,
+quieter as the skill lands, and gone when you no longer need it. **Success is the player leaving better, not staying longer.**
