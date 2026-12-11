@@ -2,6 +2,11 @@
 # global rules. any project. any language. any intelligence.
 # project-specific patterns: STYLE.md
 # written june 2026 — sum + claude
+#
+# ⭐ 19 Nov 2026, sum: this is not a bible. it is our best guess so far.
+#   START HERE, DON'T END HERE. take what you like, leave the rest, and add
+#   something uniquely your own. a rule in here that stops helping you is a
+#   rule to correct (attach the correction, dated, under it), not to obey.
 
 # ══════════════════════════════════════════════════════════════════════
 #  PAGE 0 — TABLE OF CONTENTS   (goldfish pointers)
@@ -1642,3 +1647,162 @@ whichever kind of intelligence is reading.
 **why it belongs in IC.** it is the one sentence again (line 30), from the other side of the desk: write for every intelligence that reads
 it. a guide that a tired student and a small model can both follow without guessing is the same guide. the test for one is the test
 for the other: hand it over cold, and see where they stop.
+
+## addendum, 19 Nov 2026 — write it down: guides, plans and recipes are coding for more than one intelligence
+
+sum, the afternoon the recipe idea landed: *"this is exactly coding for multiple intelligences, even if you can somehow hold a whole
+legacy code base in your head like an idiot (savant), no one else you work with can, and they can't read your mind, write it down."*
+
+**the rule.** whatever you know that the next reader needs goes on the page, in the place they will look. not because you will
+forget. because they never knew it. it holds even for the reader who seems to hold everything: a bot with a million-token window can
+keep a codebase in view for one session, and the human beside it, the small model after it, and the next session of that same bot
+cannot. a big head doesn't change the number of heads. the plan that lives only in one of them has a bus factor of one, and in this
+shop the bus comes every compaction.
+
+**the shape is the one above, again** (the guides addendum, 16 Nov): one source, two faces.
+
+- **for the bots: markdown.** exact, flat, greppable: names as spelled, fields in order, the rules, the test. a bot reads it whole and
+  checks its own work against it.
+- **for the human: html.** big, visual, pressable: the examples you can see, what each part is for, what to press. a person scans it.
+- **one source, so nothing drifts.** the json (or the folder) is the truth; both faces are made from it, never typed twice. Tutor's
+  PLAN.json makes PLAN.md (`0zweb/oz/shell/tools.js`, `plan_write`); the bear's cards are built from her pages (`0zdeck/make-html.py`).
+
+**the third instance, 19 Nov: the recipe.** Leonardo's "make more like this" (being built that day in the leo-0z lane; check `0z-leo` for where it landed): a recipe is a NAMED root folder.
+the template (the shape every film with it follows), the assets (cards, fonts, overlays, sounds), and the EXAMPLES (every film made with
+it, plus the file each one was made from). RECIPE.md for the bots, RECIPE.html for him. his words: *"we can tweak the recipe and assets
+and template … one more for human one more for bots, an md for bots and html for human, that method is golden."* so a guide teaches a
+job, a plan builds one thing, and a recipe makes more of a kind. it's the same page three times.
+
+**the tell that something isn't written down.** two of us argue about what a thing does, and the answer is one read away but nobody
+wrote the read. "I have no idea what that is" from the human (see CLAUDE.md, the tape test). a session that starts by rebuilding what
+the last one knew. a reconstruction that felt like memory (autobio entry_028: three of them in one night, caught by a file, by git, and
+by a test).
+
+**why it belongs in IC.** the one sentence: write for every intelligence that reads it. the reader you can't predict is the reason to
+write. a savant who keeps it all in their head is not a team; a page is.
+
+## addendum, 19 Nov 2026 — our recipe for guides and plans, as it stands (start here, don't end here)
+
+sum: *"explain our recipe for guides and plans in its current state, and encourage the next intelligence to take what they like, leave
+the rest and add something uniquely their own … this is not a bible, it's my best guess so far, start here, don't end here."*
+
+so this is the recipe as it runs on 19 Nov 2026, read off the code that day (`0zweb/oz/shell/tools.js`), not remembered. if the code
+and this page disagree, the code wins, and the page gets a correction.
+
+**the batons, in order** (Monaco GP: squiggy, tutor, the box; one job each, hands stay put):
+
+1. **the brief** (squiggy, `brief_write`) → `plans/<name>/BRIEF.md`: the human's own words beside what the bot heard. two columns on
+   purpose: the gap between them is where builds go wrong, and it is cheapest to see before anything is planned.
+2. **the plan** (tutor, `plan_write`) → `plans/<name>/PLAN.json`, ONE file. `PLAN.md` is made from it and says so in its first line
+   ("edit the json, not this"). only `title` and `steps` are required; the rest is the human half:
+   - **what**: what it is, in plain words a fifth grader follows.
+   - **stack**: every language its own row: which part · which language · where it runs · what wraps it. (he asked for this; it is
+     how a student learns which language is which. one row for "HTML + CSS + JS" gets said back to the bot.)
+   - **parts**: each part, the tool it is, what it does.
+   - **how** it fits together · **start**: where to begin · **test**: each check and how to run it · **rules**.
+   - **steps** (the bot half): one job each, small enough for the box to draft in one go. each says what to do, shows the code in a
+     ``` block, then one line of why. a step that makes a window or a page says so on its own line (`screen: java ScoreWin` /
+     `screen: web scores`); no other step does.
+3. **one step at a time** (`plan_step`): change ONE step or add one at the end; every other step stays exactly as it was. the plan
+   before the change is kept as `PLAN.prev.json`. (`plan_write` replaces the whole plan, so an "update" with it was a rewrite from
+   memory. that bit once, and it's why plan_step exists.)
+4. **the box drafts, a human or squiggy inserts.** only squiggy edits the code page (besides insert from box), so every change gets a
+   second look before it lands.
+
+**the walls that keep it honest:**
+- the tool says its own gaps back: a plan with no code in any step, a one-row stack, a missing human half. it reports them in words
+  the bot can act on. it never refuses a plan for them, because a plan with no code is still a plan.
+- the shape is declared to the provider as a schema, keys and all. (15 Nov: the schema said only "plan: an object", and tutor's plan
+  was refused 19 times for sending `{ how }` with no title or steps. the bot wasn't wrong; it was never shown the keys.)
+- nothing is written twice. the json is the truth; the markdown, the Plan card and the human page are made from it.
+
+**the same recipe, other kitchens:**
+- the bear's lab card (`0zdeck/lab-in.py`): her steps translated: what to do, where it goes, why, the tools in order, the name swaps
+  side by side.
+- the bear's walk (`0zdeck/make-html.py`): the code in file order, each stop its real lines, the lesson, a ⚠ where she warned. a stop
+  finds its lines by their text, so a line number can't go stale.
+- Leonardo's recipes (19 Nov, being built): a named folder holding the template, the assets and every film made with it. RECIPE.md for
+  bots, RECIPE.html for him.
+
+**what we don't know yet** (the honest edge, so you know where to push):
+- whether two faces are enough. a third reader (a screen reader, a phone, a 270M model) may want its own face.
+- the steps are sized by feel ("one go for the box"). nobody has measured what size a small model finishes clean.
+- the brief's two columns get compared by eye. a goalie could read the gap.
+
+**take what you like, leave the rest, add something uniquely your own.** this recipe came from a teacher's acceptance specs, a student
+who loses marks on semicolons, and a bot that kept being handed the wrong half of a page. yours will come from somewhere else. if
+you find a better shape, write it under this one, dated, and say what it fixed. that's how this one got here.
+
+## addendum, 16 Nov 2026 — tois: one main, its assistants, and how many tools a bot can hold
+
+sum, the night Cubby was spawned: *"this is basically the transition to tois … I have a main agent I interact with that has assistants."*
+toto, toto II, totois: the third is a ménage, three or more intelligences on one job (`~/Documents/mywei/totois/menage.md`). this is how
+they share it without stepping on each other. the job market calls it **multi-agent orchestration**; the words below are ours.
+
+**main follows the human.** whoever the human is talking to is main, and main can route to every other bot: sideways, down, and back up.
+there is no fixed boss. the human's attention picks the router.
+
+**hands stay put.** a bot's tools are its own and never travel with main. routing is about attention; permission is about the menu. they
+never mix, and that is what keeps the tangle out. in Monaco GP: tutor holds the plan, builder holds the mock, the box holds the draft,
+and **only squiggy edits the code page** (besides insert from box), so every change gets a second opinion before it lands, unless the human
+tells squiggy to change the file. his note on why: squiggy defaulted to the box every time, and for a big edit (a run of doc comments)
+switched to editing the whole file, cleanly.
+
+**receipts up, not transcripts.** the bot at the top does not get every prompt. every hand-off ends with a return note, three lines: what
+I did · where it is · what I need. more than that, the caller asks for: pull, not push. a copy of every note goes to the pile, because
+text is tiny and de-duping is easier than retrieving.
+
+**the pile.** one shared folder, a subfolder per bot, in the sandbox where every bot already has hands. a direct note lands in a bot's
+inbox as one line at the start of its next turn: the tail, so the cached head stays put. this is the raw floor of the fscbwl; the layers
+come later. the sessions that build 0z already run this shape: a notes folder is the pile, a lane's TODO is its inbox, a message between
+sessions is a direct note.
+
+**the human watches through the jewels.** each assistant's chat stays closed while the bots talk; open it and the history is there. the
+stop-light jewels and the big red STOP stay on the bar when a box is folded. one setting shows every chat as it happens. his words: *"you
+either want to watch every message with a shotgun … or you trust your bots but have jewels … the big red stop button supersedes the
+shotgun."*
+
+**how many tools a bot can hold.** this is the warning to say out loud, early, every time.
+
+- **the rule:** 5 to 7 main tools, plus at most 2 boxes of up to 10. call it under 30, ever.
+- **why:** a bot with too many tools picks the wrong one. measured, not guessed: at 55 tools on one turn the wrong one got picked
+  (`TNG/specs/SPEC-FOR-OPUS-the-bots-are-the-test.md`). the nurse held 89 on 26 Aug.
+- **the tell:** a bot gains a tool "because it is handy", a card lands on its desk and brings its whole menu, or a fix is "just give it
+  that tool too." count the menu, not the desk (a card on the desk grants nothing unless it is on the menu).
+- **the cure is never a bigger bot.** split it: a specialist under main, reached by routing, with its own short menu. the plan for food,
+  sleep and exercise is one specialist each, with the wellness bot above reading all three (15 Nov). same doctrine as the working set: the fix for a small head is a
+  smaller lane and an index outside it.
+- **who says it:** whoever is building with sum says it the moment a bot crosses the line, before the tool is added, once, plainly.
+
+why it belongs in IC: the one sentence again ("## the one sentence"; the index up top still says line 30, it sits at 121 now). a bot with a short menu and a clear boss is a new hire with a good first-day
+sheet. hand it the job cold, and see where it stops.
+
+## addendum, 1 Dec 2026 — work from the script: the read before the build, for a story
+
+sum, the night theMakingOf² went up: *"make a script, make a bible, something on disk to work from, because recollection is
+reconstruction, and neither of us can tell them apart."* it's grep before carve, said about a film.
+
+**what happened.** an eleven-minute film, four hands: him directing, the bot cutting. four times in one week the streams crossed, and
+every crossing was the same shape: one of us answered from the version of the script it was holding in its head. the beat went in the
+wrong scene, "the quote we started with" was taken to mean the newest take, a whole delivery kit was rebuilt on a misread, and a
+teacher's pasted message quietly redefined what "the video" meant. none was a reasoning error. each was a reconstruction that felt
+like recall (autobio entry_028, entry_030).
+
+**the rule, his.** *"lets start passing back a script before you edit whole kit."* before any cut, re-voice or rebuild: the lines as
+they will play, one block per line, which take and which file, then his ok, then the render. one message an edit. every edit made
+that way landed the first time.
+
+**what was on the disk, and why it worked.**
+- **the script** (`SCRIPT.md`): one living file. corrections attach; nothing is overwritten, so the story's history reads top to bottom.
+- **the recipe** (`cut/supercut.py`): the film as code, every cut a line with its reason, every reason quoting him.
+- **the bible** (`studio-writing/toto2-case/BIBLE — handy.md`): the characters' voices, so nobody rebuilds one from memory.
+- **the run log** (`cut/PY-RUNS.md`): every render, including the three where the cache lied.
+
+**who is the sensor.** the human caught by ear and eye what the bot could only confirm by measuring: a lip smear, a clipped cut-in, a
+swell twenty seconds into the upload, a blur "chasing that small box." in the loop, the human aims the instrument. and his fix is
+often simpler than the code: *"your output can just jump"* (change the shot, not the scrub).
+
+**the one line.** neither intelligence can tell recall from reconstruction, so neither gets trusted: the page does. write the script
+down, read it before you change it, and pass the change back before you build. the same move as reading the file before you edit it,
+for a story instead of code. (the verdict-line case, gap-entries/case_039, is the same lesson for tools: read what the instrument
+said, all of it, before you trust the number you wanted.)
