@@ -366,3 +366,20 @@ Cards are one of four types. The type defines what controls are always present. 
 **Monitor cards** — data display · refresh state · (optional) context inject button
 
 When building a new card, identify its category first. Wire the chrome contract before the skin.
+
+---
+
+## Gamify Everything — and Every Door Says It Is a Door (10 Dec 2026)
+
+His, looking at the beach with five hidden doors: *"how do I know to click on those things?"* A picture with secret hotspots is a
+nice picture nobody opens. **Every clickable thing in art announces itself, three ways at once:**
+
+1. **The tag** — an eat-me / drink-me tag on each door, in the scene's own voice (a luggage tag on string, a chalk arrow, a sign), always
+   on. It **hides while you scroll, drag or do anything but a landed tap**, then comes back with a flash.
+2. **The sweep** — on arrival every door **flashes**, one after another across the picture, about two seconds, then rests. Reduced motion
+   gets the tags shown still instead.
+3. **The legend** — a row of buttons, one per door, each a crop of its own spot in the picture, placed where the art has room (the beach:
+   over the crashing wave, under the words). The no-hunting road: keyboards, screen readers, the hurried.
+
+**And count it.** "2 of 5 found" turns looking into playing, and the count says there is more. Phones have no hover: tags always on.
+**Why:** discovery is the reward, but only if you know there is something to discover. Gamify everything; never hide the game.
